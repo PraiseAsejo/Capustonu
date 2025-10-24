@@ -20,15 +20,6 @@ function Footer() {
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
               <img className="social-icon" src="/src/assets/img/facebook.png" alt="Facebook" />
             </a>
-            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">
-              <img className="social-icon" src="/src/assets/img/twitter.png" alt="Twitter" />
-            </a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
-              <img className="social-icon" src="/src/assets/img/instagram.png" alt="Instagram" />
-            </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-              <img className="social-icon" src="/src/assets/img/linkedin.png" alt="LinkedIn" />
-            </a>
           </div>
         </div>
 
